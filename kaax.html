@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaax — DAY1Robotics</title>
+  <meta name="description" content="Kaax es el robot acuático de DAY1Robotics: eléctrico, de captación modular, para retirar sargazo, lirio acuático y basura flotante en la franja somera de playas, lagos y presas de México.">
+  <meta name="theme-color" content="#0a0b0b">
+
+  <!-- Open Graph: las URL deben ser absolutas para que las redes muestren la vista previa. -->
+  <link rel="canonical" href="https://alexcarvjal.github.io/day1robotics/kaax.html">
+  <meta property="og:url" content="https://alexcarvjal.github.io/day1robotics/kaax.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="DAY1Robotics">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Kaax — DAY1Robotics">
+  <meta property="og:description" content="Limpiando las aguas de México desde el día uno. One day or DAY1.">
+  <meta property="og:image" content="https://alexcarvjal.github.io/day1robotics/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de DAY1Robotics sobre una fotografía de Kaax en una presa.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" as="image" href="assets/img/kaax-lago.webp">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Navegación (idéntica en index.html, con rutas a index.html#…) ===== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="DAY1Robotics, inicio">
+        <img src="assets/img/day1robotics-logo.png" alt="DAY1Robotics" width="800" height="350">
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menú</button>
+      <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#proyectos">Proyectos</a></li>
+          <li><a href="kaax.html" aria-current="page">Kaax</a></li>
+          <li><a href="index.html#equipo">Equipo</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===== Portada del proyecto: lleva las dos frases obligatorias ===== -->
+    <section class="hero hero--kaax s-dark" aria-labelledby="kaax-title">
+      <img class="hero__bg" src="assets/img/kaax-lago.webp" alt="" width="1100" height="649" data-parallax="0.12">
+      <div class="hero__scrim"></div>
+
+      <div class="wrap hero__content">
+        <nav class="breadcrumb mono reveal" aria-label="Ruta">
+          <a href="index.html">DAY1Robotics</a><span aria-hidden="true">/</span>
+          <a href="index.html#proyectos">Proyectos</a><span aria-hidden="true">/</span>
+          <span aria-current="page">P-01 Kaax</span>
+        </nav>
+        <h1 class="display reveal" id="kaax-title" style="--d:.08s">Kaax</h1>
+        <p class="quote kaax-tagline reveal" style="--d:.16s">Limpiando las aguas de México desde el día uno</p>
+        <p class="kaax-motto reveal" style="--d:.22s">One day or DAY1</p>
+      </div>
+
+      <dl class="wrap hero__meta">
+        <div><dt>Tipo</dt><dd>Robot de superficie</dd></div>
+        <div><dt>Propulsión</dt><dd>100 % eléctrica</dd></div>
+        <div><dt>Objetivo</dt><dd>Sargazo, lirio y basura flotante</dd></div>
+        <div><dt>Estado</dt><dd>Prototipo validado en agua</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== 01 — El problema ===== -->
+    <section class="section s-light" id="problema" aria-labelledby="problema-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>01</b> — El problema</p>
+          <div class="sec-body">
+            <h2 class="h2" id="problema-title">Tres contaminantes. Un mismo síntoma.</h2>
+            <p class="lede">Basura, sargazo y lirio acuático cubren la superficie del agua, bloquean la luz y consumen el oxígeno disuelto. El daño llega primero a quienes viven del agua.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal">
+            <p class="stat__n">92,782<small>t</small></p>
+            <p class="stat__t">de sargazo retiradas en Quintana Roo durante 2025, un récord histórico. En 2026 esa cifra se superó antes de agosto.</p>
+            <p class="stat__src">Excélsior y La Jornada (2026)</p>
+          </div>
+          <div class="stat reveal" style="--d:.08s">
+            <p class="stat__n">70,000<small>ha</small></p>
+            <p class="stat__t">cubiertas por lirio acuático en más de 300 lagos, lagunas y presas del país.</p>
+            <p class="stat__src">Mongabay Latam (2022)</p>
+          </div>
+          <div class="stat reveal">
+            <p class="stat__n">148,000<small>t</small></p>
+            <p class="stat__t">de plástico que doce ríos mexicanos descargan al mar cada año.</p>
+            <p class="stat__src">Causa Natura, inventario PlanRemar (2022)</p>
+          </div>
+          <div class="stat reveal" style="--d:.08s">
+            <p class="stat__n">46.3<small>%</small></p>
+            <p class="stat__t">de las mediciones de sulfuro de hidrógeno en recolectores de sargazo superó el límite mexicano de exposición.</p>
+            <p class="stat__src">Rodríguez et al. (2026), Harmful Algae 154</p>
+          </div>
+        </div>
+
+        <div class="grid callout reveal">
+          <p class="sec-num callout__label">La respuesta actual</p>
+          <div class="callout__body">
+            <p class="quote">La maquinaria pesada retira volumen, pero también arena: Puerto Morelos perdió el 54 % del volumen de su playa en un año.</p>
+            <p class="stat__src">Silva et al. (2020), Water 12(10)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 — La solución ===== -->
+    <section class="section s-dark" id="solucion" aria-labelledby="solucion-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>02</b> — La solución</p>
+          <div class="sec-body">
+            <h2 class="h2" id="solucion-title">Un robot ligero que trabaja en el agua, antes de la orilla.</h2>
+            <p class="lede">Kaax es un robot de superficie, eléctrico y de captación modular. Retira sargazo, lirio acuático y basura flotante en la franja somera de playas, lagos y presas.</p>
+          </div>
+        </div>
+
+        <!-- Visor 3D interactivo (assets/js/viewer.js). La imagen es el respaldo si no hay WebGL. -->
+        <div class="viewer reveal" data-viewer="orbit">
+          <img class="viewer__fallback" src="assets/img/kaax-blueprint.webp" alt="Plano del chasis de Kaax" width="1700" height="1062" loading="lazy">
+          <p class="mono viewer__label">Modelo 3D · Chasis Base V3</p>
+          <p class="mono viewer__hint">Arrastra para girar</p>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar reveal">
+            <p class="mono">01 · Espectro</p>
+            <h3 class="h3">Una plataforma, varios contaminantes.</h3>
+            <p>Sargazo y lirio, plástico y basura, con mecanismos de captación intercambiables.</p>
+          </div>
+          <div class="pillar reveal" style="--d:.06s">
+            <p class="mono">02 · Zona somera</p>
+            <h3 class="h3">Trabaja flotando.</h3>
+            <p>No pisa la duna, no compacta el sustrato y no extrae arena.</p>
+          </div>
+          <div class="pillar reveal" style="--d:.12s">
+            <p class="mono">03 · Norma</p>
+            <h3 class="h3">Cumple por diseño.</h3>
+            <p>Los lineamientos de la SEMARNAT piden equipos ligeros y de baja presión sobre el sustrato. Kaax es ese equipo.</p>
+          </div>
+          <div class="pillar reveal" style="--d:.18s">
+            <p class="mono">04 · Datos</p>
+            <h3 class="h3">Mide mientras trabaja.</h3>
+            <p>Cada jornada deja un registro por zona, volumen y tiempo de operación.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 — Cómo funciona ===== -->
+    <section class="section s-light" id="como-funciona" aria-labelledby="como-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>03</b> — Cómo funciona</p>
+          <div class="sec-body">
+            <h2 class="h2" id="como-title">Navega. Detecta. Recolecta. Registra.</h2>
+          </div>
+        </div>
+
+        <div class="grid how">
+          <figure class="how__figure reveal">
+            <img src="assets/img/kaax-blueprint.webp" alt="Plano técnico del chasis de Kaax: dos flotadores, cubierta y caja estanca de la electrónica" width="1700" height="1062" loading="lazy">
+            <figcaption class="mono">Fig. — Plano del chasis</figcaption>
+          </figure>
+
+          <div class="how__steps">
+            <ol>
+              <li class="step reveal">
+                <span class="mono">01</span>
+                <div>
+                  <h3 class="h3">Navega</h3>
+                  <p>Catamarán con dos propulsores eléctricos subacuáticos y GPS. Se conduce desde la estación de control, que funciona sin internet.</p>
+                </div>
+              </li>
+              <li class="step reveal">
+                <span class="mono">02</span>
+                <div>
+                  <h3 class="h3">Detecta</h3>
+                  <p>Una cámara a bordo identifica el sargazo como un vector de color en el espacio Lab, con un umbral estadístico de tres sigmas.</p>
+                </div>
+              </li>
+              <li class="step reveal">
+                <span class="mono">03</span>
+                <div>
+                  <h3 class="h3">Recolecta</h3>
+                  <p>Dos rodillos y una red arrastran el material flotante hacia la orilla.</p>
+                </div>
+              </li>
+              <li class="step reveal">
+                <span class="mono">04</span>
+                <div>
+                  <h3 class="h3">Registra</h3>
+                  <p>Cada jornada guarda distancia recorrida por GPS, velocidad media, área barrida y cuadrantes limpiados. El peso se captura al pesar la carga.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="notes">
+              <div class="note reveal">
+                <p class="mono">Seguridad</p>
+                <p>Si el robot pierde el enlace por más de 1.5 segundos, motores y rodillos se detienen solos.</p>
+              </div>
+              <div class="note reveal">
+                <p class="mono">Principio de diseño</p>
+                <p class="quote">Ante la duda, no captar.</p>
+                <p>El modo autónomo será acotado y siempre bajo supervisión humana: un falso positivo tiene consecuencias sobre fauna viva.</p>
+              </div>
+              <div class="note reveal">
+                <p class="mono">Estación de control</p>
+                <p>Mapa de la flota, telemetría en vivo, cuadrícula de la zona y reportes por jornada. Corre en el navegador y se instala como aplicación.</p>
+                <p><a class="link-arrow" href="https://dquezada2108.github.io/kaax_app/" target="_blank" rel="noopener">Abrir la estación de control <span aria-hidden="true">↗</span><span class="sr-only"> (abre en una pestaña nueva)</span></a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 — Especificaciones técnicas (ficha de ingeniería) =====
+         Estados: Validado (probado en agua) · Prototipo (montado en la unidad actual)
+         · En desarrollo · Previsto · [PENDIENTE] (dato por completar). -->
+    <section class="section s-dark" id="especificaciones" aria-labelledby="spec-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>04</b> — Especificaciones</p>
+          <div class="sec-body">
+            <h2 class="h2" id="spec-title">Ficha técnica.</h2>
+          </div>
+        </div>
+
+        <div class="sheet reveal">
+          <dl class="sheet__head mono">
+            <div><dt>Documento</dt><dd>KX-01 · Ficha técnica</dd></div>
+            <div><dt>Unidad</dt><dd>Kaax · Chasis Base V3</dd></div>
+            <div><dt>Revisión</dt><dd>Prototipo</dd></div>
+            <div><dt>Emitido por</dt><dd>DAY1Robotics</dd></div>
+          </dl>
+
+          <table class="spec">
+            <caption class="sr-only">Especificaciones técnicas de Kaax: referencia, sistema, especificación y estado</caption>
+            <thead>
+              <tr><th scope="col">Ref.</th><th scope="col">Sistema</th><th scope="col">Especificación</th><th scope="col">Estado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>K-01</td><td>Configuración</td><td>Catamarán de superficie, no tripulado</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-02</td><td>Estructura</td><td>Piezas impresas en 3D en ASA · flotación con espuma de poliuretano de dos partes</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-03</td><td>Estanqueidad</td><td>Electrónica en caja rugosa estanca; componentes sellados, sin filtraciones</td><td><span class="status status--ok">Validado</span></td></tr>
+              <tr><td>K-04</td><td>Flotación</td><td>Estable y con desplazamiento correcto en todas las pruebas</td><td><span class="status status--ok">Validado</span></td></tr>
+              <tr><td>K-05</td><td>Carga útil</td><td>4 kg con operación estable</td><td><span class="status status--ok">Validado</span></td></tr>
+              <tr><td>K-06</td><td>Propulsión</td><td>2 × motor brushless subacuático U5 con ESC de 100 A</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-07</td><td>Energía</td><td>2 × batería LiPo 4S de 6,500 mAh (14.8 V) en paralelo</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-08</td><td>Energía solar</td><td>Panel solar a bordo</td><td><span class="status status--plan">Previsto</span></td></tr>
+              <tr><td>K-09</td><td>Cómputo a bordo</td><td>Raspberry Pi 5</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-10</td><td>Enlace</td><td>Red WiFi propia; opera sin señal externa</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-11</td><td>Navegación</td><td>GPS NEO-6M (NMEA)</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-12</td><td>Recolección</td><td>2 × servo de 360° con rodillos y red</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-13</td><td>Visión</td><td>Cámara · detección por color en espacio Lab, umbral de 3σ</td><td><span class="status status--ok">Validado</span></td></tr>
+              <tr><td>K-14</td><td>Control</td><td>Teleoperación desde la estación de control</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-15</td><td>Autonomía de navegación</td><td>Modo autónomo acotado, bajo supervisión humana</td><td><span class="status status--dev">En desarrollo</span></td></tr>
+              <tr><td>K-16</td><td>Seguridad</td><td>Paro automático de motores y rodillos a 1.5 s sin enlace</td><td><span class="status status--proto">Prototipo</span></td></tr>
+              <tr><td>K-17</td><td>Dimensiones</td><td><span class="pending">[PENDIENTE: largo × ancho × alto]</span></td><td><span class="status status--na">Por definir</span></td></tr>
+              <tr><td>K-18</td><td>Peso</td><td><span class="pending">[PENDIENTE: peso en vacío]</span></td><td><span class="status status--na">Por definir</span></td></tr>
+              <tr><td>K-19</td><td>Velocidad máxima</td><td><span class="pending">[PENDIENTE: velocidad máxima]</span></td><td><span class="status status--na">Por definir</span></td></tr>
+              <tr><td>K-20</td><td>Autonomía de batería</td><td><span class="pending">[PENDIENTE: tiempo de operación por carga]</span></td><td><span class="status status--na">Por definir</span></td></tr>
+            </tbody>
+          </table>
+
+          <div class="sheet__foot">
+            <div>
+              <p class="mono">Nota sobre la carga útil</p>
+              <p class="body-muted">Los 4 kg son lo que el robot puede llevar encima sin perder estabilidad ni flotación, no lo que recoge en una jornada.</p>
+            </div>
+            <div>
+              <p class="mono">Siguiente versión · en validación</p>
+              <p class="body-muted">ESP32-S3 con cámara para la visión a bordo, enlace LoRa SX1276 a 915 MHz para control y telemetría, y un mecanismo de captación sin servos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 — Estado actual e hitos ===== -->
+    <section class="section s-light" id="estado" aria-labelledby="estado-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>05</b> — Estado actual</p>
+          <div class="sec-body">
+            <h2 class="h2" id="estado-title">Prototipo validado en agua.</h2>
+            <p class="lede">La arquitectura funciona: flotación, propulsión eléctrica, estanqueidad, visión de bajo costo y control. El siguiente paso es escalarla.</p>
+          </div>
+        </div>
+
+        <div class="checks">
+          <div class="check reveal"><span class="status status--ok">Validado</span><h3 class="h3">Flotación</h3><p>Flotó y se desplazó correctamente en todas las pruebas.</p></div>
+          <div class="check reveal" style="--d:.06s"><span class="status status--ok">Validado</span><h3 class="h3">Carga útil</h3><p>4 kg transportados con operación estable.</p></div>
+          <div class="check reveal" style="--d:.12s"><span class="status status--ok">Validado</span><h3 class="h3">Estanqueidad</h3><p>Componentes sellados, sin filtraciones.</p></div>
+          <div class="check reveal" style="--d:.18s"><span class="status status--ok">Validado</span><h3 class="h3">Detección por color</h3><p>Identificación de material por su vector de color.</p></div>
+        </div>
+
+        <h3 class="sec-num subhead reveal">Revisión con especialistas</h3>
+        <dl class="experts">
+          <div class="reveal"><dt>Dra. Andrea Guevara</dt><dd>Doctora en materiales avanzados. Validó el uso de ASA y las condiciones de impresión 3D del casco.</dd></div>
+          <div class="reveal"><dt>Mtro. Jorge Alberto Arriaga Medina</dt><dd>Coordinador Ejecutivo del Centro Regional de Seguridad Hídrica.</dd></div>
+          <div class="reveal"><dt>Especialista en sustentabilidad</dt><dd>Validó el uso de energía solar y propuso la detección por vectores de color.</dd></div>
+        </dl>
+
+        <h3 class="sec-num subhead reveal">Hoja de ruta</h3>
+        <ol class="roadmap">
+          <li class="phase reveal"><p class="mono">Fase 1 · 0–3 meses</p><h3>Validar la arquitectura ESP32 en agua</h3><p>Unidad funcional con visión y enlace LoRa.</p></li>
+          <li class="phase reveal" style="--d:.06s"><p class="mono">Fase 2 · 3–9 meses</p><h3>Escalar casco y captación</h3><p>Unidad comercial con capacidad útil de decenas de kilogramos.</p></li>
+          <li class="phase reveal" style="--d:.12s"><p class="mono">Fase 3 · 9–15 meses</p><h3>Piloto con usuarios reales</h3><p>Diez unidades operando con cuadrillas municipales.</p></li>
+          <li class="phase reveal" style="--d:.18s"><p class="mono">Fase 4 · 15–24 meses</p><h3>Producción de serie corta</h3><p>Placa propia, proveedores directos y 50 unidades.</p></li>
+          <li class="phase reveal" style="--d:.24s"><p class="mono">Fase 5 · 24–36 meses</p><h3>Escalamiento</h3><p>250 unidades anuales y operación en enjambre.</p></li>
+        </ol>
+
+        <div class="grid callout legal reveal">
+          <p class="sec-num callout__label">Marco normativo</p>
+          <p class="callout__body body-muted">Kaax opera como embarcación menor conforme a la Ley de Navegación y Comercio Marítimos, bajo autoridad de la SEMAR, cumpliendo los lineamientos de la SEMARNAT y, de forma voluntaria, los principios del Código MASS de la OMI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 — Galería ===== -->
+    <section class="section s-dark" id="galeria" aria-labelledby="galeria-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>06</b> — Galería</p>
+          <div class="sec-body">
+            <h2 class="h2" id="galeria-title">En el agua.</h2>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="g-wide reveal">
+            <img src="assets/img/kaax-lago.webp" alt="Kaax navegando en una presa, con cerros y cielo nublado al fondo" width="1100" height="649" loading="lazy">
+            <figcaption class="mono">Fig. 01 — Prueba en presa, México</figcaption>
+          </figure>
+          <figure class="g-video reveal">
+            <video controls playsinline preload="none" poster="assets/img/kaax-video-poster.webp" width="464" height="832" aria-label="Video de Kaax operando en una presa">
+              <source src="assets/video/kaax-prueba-presa.mp4" type="video/mp4">
+            </video>
+            <figcaption class="mono">Fig. 02 — Kaax en operación</figcaption>
+          </figure>
+          <figure class="g-half reveal">
+            <img src="assets/img/kaax-casco.webp" alt="Cubierta de Kaax con la caja estanca de la electrónica sujeta sobre los flotadores" width="1100" height="649" loading="lazy">
+            <figcaption class="mono">Fig. 03 — Electrónica sellada sobre la cubierta</figcaption>
+          </figure>
+          <figure class="g-half reveal">
+            <img src="assets/img/kaax-blueprint.webp" alt="Plano técnico del chasis de Kaax en vista isométrica" width="1700" height="1062" loading="lazy">
+            <figcaption class="mono">Fig. 04 — Plano del chasis</figcaption>
+          </figure>
+          <figure class="g-third reveal">
+            <img src="assets/img/estacion-flota.webp" alt="Estación de control: mapa con la posición de cada robot y su telemetría" width="1240" height="775" loading="lazy">
+            <figcaption class="mono">Fig. 05 — Estación: flota</figcaption>
+          </figure>
+          <figure class="g-third reveal">
+            <img src="assets/img/estacion-cuadricula.webp" alt="Estación de control: zona dividida en cuadrantes recorridos por el robot" width="1240" height="775" loading="lazy">
+            <figcaption class="mono">Fig. 06 — Estación: cuadrícula</figcaption>
+          </figure>
+          <figure class="g-third reveal">
+            <img src="assets/img/estacion-reportes.webp" alt="Estación de control: reportes por jornada" width="1240" height="775" loading="lazy">
+            <figcaption class="mono">Fig. 07 — Estación: reportes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cierre ===== -->
+    <section class="section s-light" aria-labelledby="cta-title">
+      <div class="wrap grid cta reveal">
+        <h2 class="h2" id="cta-title">¿Tienes un cuerpo de agua que limpiar?</h2>
+        <div class="actions">
+          <a class="btn btn--solid" href="index.html#contacto">Hablemos <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="index.html#proyectos">Proyectos <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (idéntico en index.html) ===== -->
+  <footer class="footer s-dark">
+    <div class="wrap">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/day1robotics-logo.png" alt="DAY1Robotics" width="800" height="350" loading="lazy">
+          <p class="footer__motto">One day or DAY1</p>
+        </div>
+        <nav class="footer__col" aria-label="Sitio">
+          <h2 class="mono">Sitio</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li><a href="index.html#proyectos">Proyectos</a></li>
+            <li><a href="index.html#equipo">Equipo</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Proyectos">
+          <h2 class="mono">Proyectos</h2>
+          <ul>
+            <li><a href="kaax.html" aria-current="page">Kaax</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h2 class="mono">Redes</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/day1robotics/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+            <li><span class="pending">[PENDIENTE: LinkedIn]</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom mono">
+        <p>© <span data-year>2026</span> DAY1Robotics · México</p>
+        <a href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script src="assets/js/main.js" type="module"></script>
+  <script src="assets/js/viewer.js" type="module"></script>
+</body>
+</html>
