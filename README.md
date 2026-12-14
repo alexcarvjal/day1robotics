@@ -46,7 +46,6 @@ Busca `PENDIENTE` en el proyecto. Los visibles en pantalla usan la clase `.pendi
 | `index.html` · Contacto | Correo de contacto |
 | `index.html` · Contacto y footer de ambas páginas | Perfil de LinkedIn (u otras redes) |
 | `index.html` · formulario | ID del servicio de envío (p. ej. Formspree) en `action="https://formspree.io/f/PENDIENTE"` |
-| `kaax.html` · Ficha técnica K-17 a K-20 | Dimensiones, peso, velocidad máxima y autonomía de batería |
 
 ## Notas sobre el modelo 3D
 

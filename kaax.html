@@ -196,7 +196,7 @@
                 <span class="mono">02</span>
                 <div>
                   <h3 class="h3">Detecta</h3>
-                  <p>Una cámara a bordo identifica el sargazo como un vector de color en el espacio Lab, con un umbral estadístico de tres sigmas.</p>
+                  <p>Una cámara a bordo identifica el sargazo y el material flotante por su color.</p>
                 </div>
               </li>
               <li class="step reveal">
@@ -218,7 +218,7 @@
             <div class="notes">
               <div class="note reveal">
                 <p class="mono">Seguridad</p>
-                <p>Si el robot pierde el enlace por más de 1.5 segundos, motores y rodillos se detienen solos.</p>
+                <p>Si el robot pierde el enlace, motores y rodillos se detienen solos.</p>
               </div>
               <div class="note reveal">
                 <p class="mono">Principio de diseño</p>
@@ -236,106 +236,76 @@
       </div>
     </section>
 
-    <!-- ===== 04 — Especificaciones técnicas (ficha de ingeniería) =====
-         Estados: Validado (probado en agua) · Prototipo (montado en la unidad actual)
-         · En desarrollo · Previsto · [PENDIENTE] (dato por completar). -->
-    <section class="section s-dark" id="especificaciones" aria-labelledby="spec-title">
+    <!-- ===== 04 — Pruebas reales ===== -->
+    <section class="section s-dark" id="pruebas" aria-labelledby="pruebas-title">
       <div class="wrap">
         <div class="sec-head reveal">
-          <p class="sec-num"><b>04</b> — Especificaciones</p>
+          <p class="sec-num"><b>04</b> — Pruebas reales</p>
           <div class="sec-body">
-            <h2 class="h2" id="spec-title">Ficha técnica.</h2>
-          </div>
-        </div>
-
-        <div class="sheet reveal">
-          <dl class="sheet__head mono">
-            <div><dt>Documento</dt><dd>KX-01 · Ficha técnica</dd></div>
-            <div><dt>Unidad</dt><dd>Kaax · Chasis Base V3</dd></div>
-            <div><dt>Revisión</dt><dd>Prototipo</dd></div>
-            <div><dt>Emitido por</dt><dd>DAY1Robotics</dd></div>
-          </dl>
-
-          <table class="spec">
-            <caption class="sr-only">Especificaciones técnicas de Kaax: referencia, sistema, especificación y estado</caption>
-            <thead>
-              <tr><th scope="col">Ref.</th><th scope="col">Sistema</th><th scope="col">Especificación</th><th scope="col">Estado</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>K-01</td><td>Configuración</td><td>Catamarán de superficie, no tripulado</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-02</td><td>Estructura</td><td>Piezas impresas en 3D en ASA · flotación con espuma de poliuretano de dos partes</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-03</td><td>Estanqueidad</td><td>Electrónica en caja rugosa estanca; componentes sellados, sin filtraciones</td><td><span class="status status--ok">Validado</span></td></tr>
-              <tr><td>K-04</td><td>Flotación</td><td>Estable y con desplazamiento correcto en todas las pruebas</td><td><span class="status status--ok">Validado</span></td></tr>
-              <tr><td>K-05</td><td>Carga útil</td><td>4 kg con operación estable</td><td><span class="status status--ok">Validado</span></td></tr>
-              <tr><td>K-06</td><td>Propulsión</td><td>2 × motor brushless subacuático U5 con ESC de 100 A</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-07</td><td>Energía</td><td>2 × batería LiPo 4S de 6,500 mAh (14.8 V) en paralelo</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-08</td><td>Energía solar</td><td>Panel solar a bordo</td><td><span class="status status--plan">Previsto</span></td></tr>
-              <tr><td>K-09</td><td>Cómputo a bordo</td><td>Raspberry Pi 5</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-10</td><td>Enlace</td><td>Red WiFi propia; opera sin señal externa</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-11</td><td>Navegación</td><td>GPS NEO-6M (NMEA)</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-12</td><td>Recolección</td><td>2 × servo de 360° con rodillos y red</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-13</td><td>Visión</td><td>Cámara · detección por color en espacio Lab, umbral de 3σ</td><td><span class="status status--ok">Validado</span></td></tr>
-              <tr><td>K-14</td><td>Control</td><td>Teleoperación desde la estación de control</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-15</td><td>Autonomía de navegación</td><td>Modo autónomo acotado, bajo supervisión humana</td><td><span class="status status--dev">En desarrollo</span></td></tr>
-              <tr><td>K-16</td><td>Seguridad</td><td>Paro automático de motores y rodillos a 1.5 s sin enlace</td><td><span class="status status--proto">Prototipo</span></td></tr>
-              <tr><td>K-17</td><td>Dimensiones</td><td><span class="pending">[PENDIENTE: largo × ancho × alto]</span></td><td><span class="status status--na">Por definir</span></td></tr>
-              <tr><td>K-18</td><td>Peso</td><td><span class="pending">[PENDIENTE: peso en vacío]</span></td><td><span class="status status--na">Por definir</span></td></tr>
-              <tr><td>K-19</td><td>Velocidad máxima</td><td><span class="pending">[PENDIENTE: velocidad máxima]</span></td><td><span class="status status--na">Por definir</span></td></tr>
-              <tr><td>K-20</td><td>Autonomía de batería</td><td><span class="pending">[PENDIENTE: tiempo de operación por carga]</span></td><td><span class="status status--na">Por definir</span></td></tr>
-            </tbody>
-          </table>
-
-          <div class="sheet__foot">
-            <div>
-              <p class="mono">Nota sobre la carga útil</p>
-              <p class="body-muted">Los 4 kg son lo que el robot puede llevar encima sin perder estabilidad ni flotación, no lo que recoge en una jornada.</p>
-            </div>
-            <div>
-              <p class="mono">Siguiente versión · en validación</p>
-              <p class="body-muted">ESP32-S3 con cámara para la visión a bordo, enlace LoRa SX1276 a 915 MHz para control y telemetría, y un mecanismo de captación sin servos.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 05 — Estado actual e hitos ===== -->
-    <section class="section s-light" id="estado" aria-labelledby="estado-title">
-      <div class="wrap">
-        <div class="sec-head reveal">
-          <p class="sec-num"><b>05</b> — Estado actual</p>
-          <div class="sec-body">
-            <h2 class="h2" id="estado-title">Prototipo validado en agua.</h2>
-            <p class="lede">La arquitectura funciona: flotación, propulsión eléctrica, estanqueidad, visión de bajo costo y control. El siguiente paso es escalarla.</p>
+            <h2 class="h2" id="pruebas-title">Probado fuera del laboratorio.</h2>
+            <p class="lede">Kaax ya operó en tres entornos reales: un parque, una presa y un entorno privado.</p>
           </div>
         </div>
 
         <div class="checks">
-          <div class="check reveal"><span class="status status--ok">Validado</span><h3 class="h3">Flotación</h3><p>Flotó y se desplazó correctamente en todas las pruebas.</p></div>
-          <div class="check reveal" style="--d:.06s"><span class="status status--ok">Validado</span><h3 class="h3">Carga útil</h3><p>4 kg transportados con operación estable.</p></div>
-          <div class="check reveal" style="--d:.12s"><span class="status status--ok">Validado</span><h3 class="h3">Estanqueidad</h3><p>Componentes sellados, sin filtraciones.</p></div>
-          <div class="check reveal" style="--d:.18s"><span class="status status--ok">Validado</span><h3 class="h3">Detección por color</h3><p>Identificación de material por su vector de color.</p></div>
+          <div class="check reveal"><span class="status status--ok">Probado</span><h3 class="h3">Parque de los Lirios</h3><p>Estado de México.</p></div>
+          <div class="check reveal" style="--d:.06s"><span class="status status--ok">Probado</span><h3 class="h3">Presa La Concepción</h3><p>Prueba en agua abierta.</p></div>
+          <div class="check reveal" style="--d:.12s"><span class="status status--ok">Probado</span><h3 class="h3">Entorno privado</h3><p>Hotel · noviembre de 2026.</p></div>
         </div>
 
-        <h3 class="sec-num subhead reveal">Revisión con especialistas</h3>
-        <dl class="experts">
-          <div class="reveal"><dt>Dra. Andrea Guevara</dt><dd>Doctora en materiales avanzados. Validó el uso de ASA y las condiciones de impresión 3D del casco.</dd></div>
-          <div class="reveal"><dt>Mtro. Jorge Alberto Arriaga Medina</dt><dd>Coordinador Ejecutivo del Centro Regional de Seguridad Hídrica.</dd></div>
-          <div class="reveal"><dt>Especialista en sustentabilidad</dt><dd>Validó el uso de energía solar y propuso la detección por vectores de color.</dd></div>
-        </dl>
+        <div class="gallery">
+          <figure class="g-half reveal">
+            <img src="assets/img/kaax-prueba-canal.webp" alt="Kaax navega por un canal mientras un integrante del equipo lo opera desde una laptop en el muelle" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — Navegación teleoperada</figcaption>
+          </figure>
+          <figure class="g-half reveal" style="--d:.06s">
+            <img src="assets/img/kaax-prueba-agua.webp" alt="Kaax flotando junto al muelle, con la caja estanca sujeta sobre la cubierta" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — Kaax en el agua</figcaption>
+          </figure>
+          <figure class="g-half reveal" style="--d:.12s">
+            <img src="assets/img/kaax-prueba-operacion.webp" alt="Integrante del equipo sentado en el muelle con una laptop, operando a Kaax en el agua" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — Estación de control en campo</figcaption>
+          </figure>
+        </div>
 
-        <h3 class="sec-num subhead reveal">Hoja de ruta</h3>
-        <ol class="roadmap">
-          <li class="phase reveal"><p class="mono">Fase 1 · 0–3 meses</p><h3>Validar la arquitectura ESP32 en agua</h3><p>Unidad funcional con visión y enlace LoRa.</p></li>
-          <li class="phase reveal" style="--d:.06s"><p class="mono">Fase 2 · 3–9 meses</p><h3>Escalar casco y captación</h3><p>Unidad comercial con capacidad útil de decenas de kilogramos.</p></li>
-          <li class="phase reveal" style="--d:.12s"><p class="mono">Fase 3 · 9–15 meses</p><h3>Piloto con usuarios reales</h3><p>Diez unidades operando con cuadrillas municipales.</p></li>
-          <li class="phase reveal" style="--d:.18s"><p class="mono">Fase 4 · 15–24 meses</p><h3>Producción de serie corta</h3><p>Placa propia, proveedores directos y 50 unidades.</p></li>
-          <li class="phase reveal" style="--d:.24s"><p class="mono">Fase 5 · 24–36 meses</p><h3>Escalamiento</h3><p>250 unidades anuales y operación en enjambre.</p></li>
-        </ol>
+        <h3 class="sec-num subhead reveal">Validado en agua</h3>
+        <div class="checks">
+          <div class="check reveal"><span class="status status--ok">Validado</span><h3 class="h3">Flotación</h3><p>Flotó y se desplazó correctamente en todas las pruebas.</p></div>
+          <div class="check reveal" style="--d:.06s"><span class="status status--ok">Validado</span><h3 class="h3">Estanqueidad</h3><p>Componentes sellados, sin filtraciones.</p></div>
+          <div class="check reveal" style="--d:.12s"><span class="status status--ok">Validado</span><h3 class="h3">Detección por color</h3><p>Identificación del material flotante por su color.</p></div>
+        </div>
 
         <div class="grid callout legal reveal">
           <p class="sec-num callout__label">Marco normativo</p>
           <p class="callout__body body-muted">Kaax opera como embarcación menor conforme a la Ley de Navegación y Comercio Marítimos, bajo autoridad de la SEMAR, cumpliendo los lineamientos de la SEMARNAT y, de forma voluntaria, los principios del Código MASS de la OMI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 — Conferencia internacional ===== -->
+    <section class="section s-light" id="conferencia" aria-labelledby="conferencia-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>05</b> — Conferencia internacional</p>
+          <div class="sec-body">
+            <h2 class="h2" id="conferencia-title">Kaax en la 4ª Conferencia UE-Caribe Global Gateway sobre Sargazo.</h2>
+            <p class="lede">Llevamos el robot al encuentro internacional sobre la cadena de valor del sargazo en el Caribe. Cancún, Quintana Roo, 1 y 2 de octubre de 2026.</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="g-half reveal">
+            <img src="assets/img/kaax-conferencia-sala.webp" alt="Dos integrantes de DAY1Robotics con Kaax sobre el escenario de la conferencia, frente a la pantalla con el título del encuentro" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — Escenario principal</figcaption>
+          </figure>
+          <figure class="g-half reveal" style="--d:.06s">
+            <img src="assets/img/kaax-conferencia-equipo.webp" alt="Dos integrantes de DAY1Robotics con sudaderas de Kaax, con el robot detrás de ellos en el escenario" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — El equipo con Kaax</figcaption>
+          </figure>
+          <figure class="g-half reveal" style="--d:.12s">
+            <img src="assets/img/kaax-conferencia-robot.webp" alt="Kaax sobre el escenario, bajo la pantalla que anuncia la conferencia en Cancún" width="1100" height="825" loading="lazy">
+            <figcaption class="mono">Fig. — Kaax en exhibición</figcaption>
+          </figure>
         </div>
       </div>
     </section>

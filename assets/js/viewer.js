@@ -2,7 +2,7 @@
 
    Contenedores admitidos:
      <div data-viewer="hero">   portada: gira lento y con el scroll; no se toca.
-     <div data-viewer="orbit">  ficha de Kaax: el visitante lo gira con el ratón.
+     <div data-viewer="orbit">  página de Kaax: el visitante lo gira con el ratón.
 
    - El GLB (assets/model/kaax.glb) se descarga una sola vez y se clona por visor.
    - Cada visor se crea al acercarse a la pantalla y deja de renderizar fuera de ella.
