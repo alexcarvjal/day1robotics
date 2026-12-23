@@ -11,20 +11,20 @@
 set -euo pipefail
 IN=${1:?carpeta de clips}; OUT=${2:?carpeta de salida}
 mkdir -p "$OUT"
-FADE=0.6
+FADE=0.4
 
 # versión: d escritorio, m celular, * ambas · dur: segundos en pantalla · lento: 2 = mitad de velocidad
 # x: encuadre horizontal al recortar para celular (0 izquierda, 1 derecha)
 #  versión id       inicio dur  lento x
 SHOTS=(
-  "* 5144571   1.0  4.2  1  0.5"    # mar limpio, Playa del Carmen
-  "* 36370674  0.5  4.2  1  0.45"   # línea de sargazo en la playa
-  "* 25176491  0.5  5.2  1  0.35"   # olas cargadas de sargazo
-  "* 25666517  0.2  4.4  1  0.35"   # sargazo con basura
-  "* 2021647   0.5  4.0  1  0.5"    # lirio acuático
-  "d 0194     16.2  4.2  1  0"      # Kaax se acerca entre alga flotante
-  "m 0194     14.9  4.2  2  0.29"
-  "* 0194      3.2  5.4  2  0.6"    # Kaax avanza; encima va el titular
+  "* 5144571   1.0  2.3  1  0.5"    # mar limpio, Playa del Carmen
+  "* 36370674  0.5  2.4  1  0.45"   # línea de sargazo en la playa
+  "* 25176491  0.5  3.7  1  0.35"   # olas cargadas de sargazo
+  "* 25666517  0.2  2.2  1  0.35"   # sargazo con basura
+  "* 2021647   0.5  2.7  1  0.5"    # lirio acuático
+  "d 0194     17.4  2.7  1  0"      # Kaax se acerca entre alga flotante
+  "m 0194     15.6  2.7  2  0.29"
+  "* 0194      4.0  3.2  2  0.6"    # Kaax avanza; encima va el titular
 )
 
 build() { # versión ancho alto crf salida

@@ -244,7 +244,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   grid-area: 1 / 1; align-self: end; max-width: 17ch;
   font: 400 clamp(2.4rem, 6vw, 5.5rem)/1.04 var(--f-serif); letter-spacing: -.02em; text-wrap: balance;
   opacity: 0; transform: translateY(12px);
-  transition: opacity .7s var(--ease), transform .9s var(--ease);
+  transition: opacity .4s var(--ease), transform .5s var(--ease);
 }
 .film__line small { display: block; margin-top: 1rem; font: 400 clamp(1rem, 1.3vw, 1.2rem)/1.4 var(--f-sans); letter-spacing: 0; }
 .film__line.is-on { opacity: 1; transform: none; }

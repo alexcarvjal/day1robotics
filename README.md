@@ -45,6 +45,7 @@ Está en `assets/video/intro-desktop.mp4` e `intro-mobile.mp4`. Para volver a mo
 1. Junta en una carpeta **fuera del repositorio** los clips de Vecteezy [5144571](https://www.vecteezy.com/video/5144571), [36370674](https://www.vecteezy.com/video/36370674), [25176491](https://www.vecteezy.com/video/25176491), [25666517](https://www.vecteezy.com/video/25666517) y [2021647](https://www.vecteezy.com/video/2021647), más el video propio `IMG_0194.MOV`.
 2. `tools/build-film.sh <carpeta-de-clips> assets/video` (necesita ffmpeg).
 3. Si cambian las duraciones, ajusta `data-from`, `data-to` y `data-title-at` en `index.html`.
+4. Sube el número de `?v=` en `data-desktop` y `data-mobile`, para que ningún navegador use la película anterior guardada.
 
 No subas los clips originales: la licencia prohíbe redistribuirlos sueltos y los videos del teléfono llevan la ubicación GPS. La licencia gratuita exige el crédito del footer.
 
