@@ -46,7 +46,7 @@ export const register: Register = on => {
     return (
       <Svg
         source={ESCENA}
-        alt="Mapa de operaciones de DAY1Robotics: México, sus corrientes marinas y el robot Kaax"
+        alt="Mapa de operaciones de DAY1Robotics: México y sus corrientes marinas"
         isInteractive
       />
     )

@@ -1,6 +1,6 @@
 {
   "name": "day1-expediente",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Expediente DAY1: el mapa de operaciones de DAY1Robotics detrás de la app, con mensajes como fichas de expediente.",
   "author": { "name": "alexcarvjal" }
 }
