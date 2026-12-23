@@ -21,6 +21,8 @@ docs/FIREBASE.md             Guía para conectar el formulario
 tools/build-film.sh          Monta la película a partir de los clips originales
 assets/model/kaax.glb        Modelo 3D de Kaax (chasis Base V3), 2.4 MB
 assets/img/, assets/video/   Imágenes en WebP, logotipo y videos
+fondo/                       Fondo animado "Expediente DAY1" (independiente del sitio)
+tools/fondo/                 Exporta el fondo a video 4K o a un solo HTML
 anterior/                    Versión anterior del sitio (diciembre de 2026), completa e independiente
 ```
 
@@ -47,6 +49,17 @@ Está en `assets/video/intro-desktop.mp4` e `intro-mobile.mp4`. Para volver a mo
 3. Si cambian las duraciones, ajusta `data-from`, `data-to` y `data-title-at` en `index.html`.
 
 No subas los clips originales: la licencia prohíbe redistribuirlos sueltos y los videos del teléfono llevan la ubicación GPS. La licencia gratuita exige el crédito del footer.
+
+## Fondo animado
+
+`fondo/index.html` es un fondo de estilo agencia de inteligencia: mapa de México, Kaax en 3D y fichas que se desclasifican. Bucle de 50 s; `?t=20` lo abre en ese segundo. Los textos y cifras están en `ESCENAS`, al inicio de `fondo/fondo.js`. Las corrientes del mapa son ilustrativas.
+
+```bash
+node tools/fondo/exportar.cjs <carpeta-de-trabajo>                       # video 4K, 30 fps
+node tools/fondo/empaquetar.cjs <carpeta-node_modules> fondo-day1.html   # un solo archivo sin internet
+```
+
+Mapa: Natural Earth (dominio público).
 
 ## Agregar un proyecto
 
