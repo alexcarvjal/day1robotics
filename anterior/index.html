@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DAY1Robotics — One day or DAY1</title>
+  <meta name="description" content="DAY1Robotics es una startup mexicana de robótica acuática. Desarrollamos Kaax, un robot eléctrico que retira sargazo, lirio acuático y basura flotante de los cuerpos de agua de México.">
+  <meta name="theme-color" content="#0a0b0b">
+
+  <!-- Open Graph: las URL deben ser absolutas para que las redes muestren la vista previa. -->
+  <!-- Versión anterior del sitio: fuera de los buscadores para no competir con la actual. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://alexcarvjal.github.io/day1robotics/">
+  <meta property="og:url" content="https://alexcarvjal.github.io/day1robotics/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DAY1Robotics">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="DAY1Robotics — One day or DAY1">
+  <meta property="og:description" content="Startup mexicana de robótica acuática. Kaax: limpiando las aguas de México desde el día uno.">
+  <meta property="og:image" content="https://alexcarvjal.github.io/day1robotics/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logotipo de DAY1Robotics sobre una fotografía de Kaax en una presa.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Tipografías: grotesca (titulares), serif editorial (frases) y monoespaciada (etiquetas). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DAY1Robotics",
+    "slogan": "One day or DAY1",
+    "description": "Startup mexicana de robótica acuática.",
+    "url": "https://alexcarvjal.github.io/day1robotics/",
+    "logo": "https://alexcarvjal.github.io/day1robotics/assets/img/day1robotics-logo.png",
+    "sameAs": ["https://www.instagram.com/day1robotics/"]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Navegación (idéntica en kaax.html: si cambias una, cambia la otra) ===== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__logo" href="index.html" aria-label="DAY1Robotics, inicio">
+        <img src="assets/img/day1robotics-logo.png" alt="DAY1Robotics" width="800" height="350">
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menú</button>
+      <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="kaax.html">Kaax</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===== Inicio ===== -->
+    <section class="hero s-dark" id="inicio" aria-labelledby="hero-title">
+      <!-- Modelo 3D de Kaax (assets/js/viewer.js). Decorativo: el contenido no depende de él. -->
+      <div class="hero__stage" data-viewer="hero"></div>
+      <div class="hero__scrim"></div>
+
+      <div class="wrap hero__content">
+        <p class="mono hero__eyebrow reveal">DAY1Robotics · Robótica acuática · México</p>
+        <h1 class="display reveal" id="hero-title" style="--d:.08s">One day or DAY1</h1>
+        <p class="lede reveal" style="--d:.16s">Desarrollamos tecnología para solucionar los problemas de México.</p>
+        <div class="actions reveal" style="--d:.24s">
+          <a class="btn btn--solid" href="kaax.html">Conocer Kaax <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="#nosotros">Nosotros <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <dl class="wrap hero__meta">
+        <div><dt>Proyecto activo</dt><dd>Kaax</dd></div>
+        <div><dt>Estado</dt><dd>Prototipo validado en agua</dd></div>
+        <div><dt>Enfoque</dt><dd>Sargazo, lirio y basura flotante</dd></div>
+        <div><dt>Base</dt><dd>México</dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== 01 — Nosotros ===== -->
+    <section class="section s-light" id="nosotros" aria-labelledby="nosotros-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>01</b> — Nosotros</p>
+          <div class="sec-body">
+            <h2 class="h2" id="nosotros-title">Una startup mexicana de robótica acuática.</h2>
+            <p class="lede">DAY1Robotics diseña y construye robots y mecanismos para limpiar presas, lagos, ríos y costas. Nuestro primer proyecto es Kaax.</p>
+          </div>
+        </div>
+
+        <!-- Origen del nombre: D-A-Y son las iniciales de los tres fundadores. -->
+        <div class="grid reveal">
+          <p class="sec-num" style="grid-column: 1 / 4;">Origen del nombre</p>
+          <p class="quote about__intro">DAY1 nace de las iniciales de sus tres fundadores.</p>
+        </div>
+
+        <ol class="dayname" aria-label="Iniciales de DAY1">
+          <li class="dayname__cell reveal">
+            <span class="dayname__letter" aria-hidden="true">D</span>
+            <span class="dayname__name"><b>D</b>iego</span>
+          </li>
+          <li class="dayname__cell reveal" style="--d:.08s">
+            <span class="dayname__letter" aria-hidden="true">A</span>
+            <span class="dayname__name"><b>A</b>lejandro</span>
+          </li>
+          <li class="dayname__cell reveal" style="--d:.16s">
+            <span class="dayname__letter" aria-hidden="true">Y</span>
+            <span class="dayname__name"><b>Y</b>ael</span>
+          </li>
+          <li class="dayname__cell dayname__cell--one reveal" style="--d:.24s">
+            <span class="dayname__letter" aria-hidden="true">1</span>
+            <span class="dayname__name">One day or DAY1</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 02 — Misión ===== -->
+    <section class="section section--full s-dark" id="mision" aria-labelledby="mision-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <h2 class="sec-num" id="mision-title"><b>02</b> — Misión</h2>
+          <div class="sec-body">
+            <blockquote class="quote mission__quote">
+              Desarrollar robótica accesible que retire vegetación invasora y residuos de presas, lagos, ríos y costas, y que saque a las personas de un trabajo manual que hoy pone en riesgo su salud.
+            </blockquote>
+          </div>
+        </div>
+        <div class="grid mission__cols">
+          <div class="mission__col reveal">
+            <p class="mono">Visión</p>
+            <p>Flotas de robots Kaax desplegadas a escala nacional, manteniendo limpios los cuerpos de agua de México de forma continua y a una fracción del costo actual.</p>
+          </div>
+          <div class="mission__col reveal" style="--d:.1s">
+            <p class="mono">Principio</p>
+            <p>Ante la duda, no captar. Autonomía acotada y siempre bajo supervisión humana: un falso positivo tiene consecuencias sobre fauna viva.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 — Proyectos ===== -->
+    <section class="section s-light" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>03</b> — Proyectos</p>
+          <div class="sec-body">
+            <h2 class="h2" id="proyectos-title">Lo que construimos.</h2>
+          </div>
+        </div>
+
+        <div class="projects">
+          <!-- Proyecto P-01. REGLA: toda tarjeta de proyecto lleva las dos frases,
+               "Limpiando las aguas de México desde el día uno" (del proyecto) y "One day or DAY1" (de la empresa). -->
+          <article class="project reveal" aria-labelledby="p01-title">
+            <a class="project__media" href="kaax.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/kaax-casco.webp" alt="" width="1100" height="649" loading="lazy">
+            </a>
+            <div class="project__body">
+              <p class="mono">P-01 · Robótica acuática · Prototipo validado</p>
+              <h3 class="project__title" id="p01-title">Kaax</h3>
+              <p class="project__tagline">Limpiando las aguas de México desde el día uno</p>
+              <p class="project__motto">One day or DAY1</p>
+              <p class="project__text">Robot de superficie eléctrico que retira sargazo, lirio acuático y basura flotante en la franja somera de playas, lagos y presas.</p>
+              <dl class="facts">
+                <div><dt>Pruebas</dt><dd>3 entornos reales</dd></div>
+                <div><dt>Propulsión</dt><dd>100 % eléctrica</dd></div>
+                <div><dt>Control</dt><dd>Teleoperado</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn btn--solid" href="kaax.html">Ver proyecto <span class="arrow" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PLANTILLA para un proyecto nuevo: copia este bloque, quita los comentarios y
+               crea su página (p. ej. proyecto.html) a partir de kaax.html.
+          <article class="project reveal" aria-labelledby="p02-title">
+            <a class="project__media" href="proyecto.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/proyecto.webp" alt="" width="1100" height="649" loading="lazy">
+            </a>
+            <div class="project__body">
+              <p class="mono">P-02 · Área · Estado</p>
+              <h3 class="project__title" id="p02-title">Nombre</h3>
+              <p class="project__tagline">Frase del proyecto</p>
+              <p class="project__motto">One day or DAY1</p>
+              <p class="project__text">Descripción en una frase.</p>
+              <div class="actions">
+                <a class="btn btn--solid" href="proyecto.html">Ver proyecto <span class="arrow" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 — Equipo ===== -->
+    <section class="section s-white" id="equipo" aria-labelledby="equipo-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>04</b> — Equipo</p>
+          <div class="sec-body">
+            <h2 class="h2" id="equipo-title">Los fundadores.</h2>
+            <p class="lede">Repartimos el trabajo según lo que cada proyecto pide, no según un puesto.</p>
+          </div>
+        </div>
+
+        <div class="team">
+          <article class="member reveal">
+            <div class="member__photo"><img src="assets/img/equipo-diego.webp" alt="Retrato de Diego" width="560" height="560" loading="lazy"></div>
+            <p class="mono member__initial">D</p>
+            <h3 class="h3 member__name">Diego</h3>
+            <p class="member__role">Hardware, firmware y el sistema de control de la flota.</p>
+          </article>
+          <article class="member reveal" style="--d:.08s">
+            <div class="member__photo"><img src="assets/img/equipo-alejandro.webp" alt="Retrato de Alejandro" width="560" height="560" loading="lazy"></div>
+            <p class="mono member__initial">A</p>
+            <h3 class="h3 member__name">Alejandro</h3>
+            <p class="member__role">Área Comercial, Logística e Investigación.</p>
+          </article>
+          <article class="member reveal" style="--d:.16s">
+            <div class="member__photo"><img src="assets/img/equipo-yael.webp" alt="Retrato de Yael" width="560" height="560" loading="lazy"></div>
+            <p class="mono member__initial">Y</p>
+            <h3 class="h3 member__name">Yael</h3>
+            <p class="member__role">Diseño mecánico y desarrollo del proyecto.</p>
+          </article>
+        </div>
+
+        <figure class="team-photo reveal">
+          <img src="assets/img/equipo-kaax.webp" alt="Tres integrantes del equipo de DAY1Robotics sentados en un muelle junto a Kaax" width="1400" height="788" loading="lazy">
+          <figcaption class="mono">El equipo con Kaax en pruebas de campo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== 05 — Contacto ===== -->
+    <section class="section s-dark" id="contacto" aria-labelledby="contacto-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-num"><b>05</b> — Contacto</p>
+          <div class="sec-body">
+            <h2 class="h2" id="contacto-title">Hablemos.</h2>
+            <p class="lede">Si tienes un cuerpo de agua con un problema, o quieres saber si Kaax aplica a tu caso, escríbenos.</p>
+          </div>
+        </div>
+
+        <div class="grid contact">
+          <div class="contact__info reveal">
+            <dl class="contact__list">
+              <div><dt>Correo</dt><dd><span class="pending">[PENDIENTE: correo de contacto]</span></dd></div>
+              <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/day1robotics/" target="_blank" rel="noopener">@day1robotics <span aria-hidden="true">↗</span><span class="sr-only"> (abre en una pestaña nueva)</span></a></dd></div>
+              <div><dt>LinkedIn</dt><dd><span class="pending">[PENDIENTE: perfil de LinkedIn]</span></dd></div>
+              <div><dt>Ubicación</dt><dd>México</dd></div>
+            </dl>
+          </div>
+
+          <!-- Formulario: GitHub Pages no recibe datos. Crea un formulario en un servicio como
+               Formspree y reemplaza PENDIENTE en el action por su ID. Mientras diga PENDIENTE,
+               main.js muestra un aviso en lugar de enviar. -->
+          <form class="contact__form reveal" id="contact-form" action="https://formspree.io/f/PENDIENTE" method="POST" style="--d:.1s">
+            <div class="field">
+              <label for="f-nombre">Nombre</label>
+              <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-correo">Correo</label>
+              <input id="f-correo" name="correo" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-mensaje">Mensaje</label>
+              <textarea id="f-mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+            <!-- Trampa para bots: una persona no ve este campo. -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <button class="btn btn--solid" type="submit">Enviar mensaje <span class="arrow" aria-hidden="true">→</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note"><span class="pending">[PENDIENTE: conectar el formulario a un servicio de envío]</span></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer (idéntico en kaax.html) ===== -->
+  <footer class="footer s-dark">
+    <div class="wrap">
+      <div class="grid footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/day1robotics-logo.png" alt="DAY1Robotics" width="800" height="350" loading="lazy">
+          <p class="footer__motto">One day or DAY1.</p>
+        </div>
+        <nav class="footer__col" aria-label="Sitio">
+          <h2 class="mono">Sitio</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li><a href="index.html#proyectos">Proyectos</a></li>
+            <li><a href="index.html#equipo">Equipo</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__col" aria-label="Proyectos">
+          <h2 class="mono">Proyectos</h2>
+          <ul>
+            <li><a href="kaax.html">Kaax</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h2 class="mono">Redes</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/day1robotics/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+            <li><span class="pending">[PENDIENTE: LinkedIn]</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom mono">
+        <p>© <span data-year>2026</span> DAY1Robotics · México</p>
+        <a href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- three.js fijado a una versión exacta; sólo lo usa el visor 3D. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script src="assets/js/main.js" type="module"></script>
+  <script src="assets/js/viewer.js" type="module"></script>
+</body>
+</html>

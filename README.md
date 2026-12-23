@@ -21,6 +21,7 @@ docs/FIREBASE.md             Guía para conectar el formulario
 tools/build-film.sh          Monta la película a partir de los clips originales
 assets/model/kaax.glb        Modelo 3D de Kaax (chasis Base V3), 2.4 MB
 assets/img/, assets/video/   Imágenes en WebP, logotipo y videos
+anterior/                    Versión anterior del sitio (diciembre de 2026), completa e independiente
 ```
 
 La navegación y el footer están repetidos en `index.html`, `kaax.html` y `privacidad.html`: si cambias uno, cambia los otros.
