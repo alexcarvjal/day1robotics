@@ -22,6 +22,7 @@ tools/build-film.sh          Monta la película a partir de los clips originales
 assets/model/kaax.glb        Modelo 3D de Kaax (chasis Base V3), 2.4 MB
 assets/img/, assets/video/   Imágenes en WebP, logotipo y videos
 fondo/                       Fondo animado "Expediente DAY1" (independiente del sitio)
+tema-claude/                 Tema "Expediente DAY1" para Claude Code (plugin, independiente del sitio)
 tools/fondo/                 Exporta el fondo a video 4K o a un solo HTML
 anterior/                    Versión anterior del sitio (diciembre de 2026), completa e independiente
 ```
