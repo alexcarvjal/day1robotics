@@ -505,10 +505,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .g-two video { height: auto; aspect-ratio: 16 / 9; }
 .g-half { grid-column: span 4; }
 .g-half img { aspect-ratio: 4 / 3; }
-.g-third { grid-column: span 4; }
-.g-third img { aspect-ratio: 16 / 10; object-position: top left; }
+/* En el agua: dos fotos apiladas junto al video vertical. */
+.gallery--field .g-wide img { aspect-ratio: 21 / 9; }
+.gallery--field .g-wide:first-child img { object-position: 50% 85%; }
 @media (max-width: 860px) {
-  .g-wide, .g-two, .g-video, .g-half, .g-third { grid-column: 1 / -1; grid-row: auto; }
+  .g-wide, .g-two, .g-video, .g-half { grid-column: 1 / -1; grid-row: auto; }
+  .gallery--field .g-wide img { aspect-ratio: 17 / 10; }
   .g-video video { height: auto; max-height: 80vh; aspect-ratio: 464 / 832; }
 }
 

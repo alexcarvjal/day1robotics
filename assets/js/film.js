@@ -9,8 +9,8 @@
               sin JS, sin archivo de video, con error de carga o con autoplay bloqueado.
      playing  corre la película; el titular espera.
      paused   pausada por el visitante.
-   Con prefers-reduced-motion, ahorro de datos, o si ya se vio en esta visita, empieza en
-   static y se ofrece "Ver película". */
+   Arranca sola cada vez que se entra a la página, en cuanto la portada está a la vista.
+   Con prefers-reduced-motion o ahorro de datos empieza en static y se ofrece "Ver película". */
 
 const film = document.querySelector(".film");
 const video = film?.querySelector("video");
@@ -25,11 +25,12 @@ if (film && src) {
   const btnSkip = film.querySelector("[data-film-skip]");
   const btnPlay = film.querySelector("[data-film-play]");
   const titleAt = parseFloat(film.dataset.titleAt);
-  const SEEN = "day1-film";
-  let onScreen = true;
-
-  const seen = () => { try { return sessionStorage.getItem(SEEN) === "1"; } catch { return false; } };
-  const markSeen = () => { try { sessionStorage.setItem(SEEN, "1"); } catch { /* modo privado */ } };
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+  let autoStart = !calm;   // pendiente de arrancar sola; ocurre una vez por carga
+  // Con un enlace a otra sección (#equipo), el navegador pasa un instante por la portada
+  // antes de bajar: ese instante no cuenta como estar a la vista.
+  const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  let passing = Boolean(target) && target.getBoundingClientRect().top + scrollY > innerHeight / 2;
 
   function setState(state) {
     film.dataset.state = state;
@@ -46,9 +47,10 @@ if (film && src) {
     requestAnimationFrame(frame);
   }
 
-  function finish() { markSeen(); setState("static"); }
+  function finish() { setState("static"); }
 
   async function play(fromStart) {
+    autoStart = false;
     if (!video.src) video.src = src;
     if (fromStart) video.currentTime = 0;
     try {
@@ -72,13 +74,12 @@ if (film && src) {
     film.querySelector("h1").focus({ preventScroll: true });
   });
 
+  // Arranca al quedar a la vista: así también funciona al entrar por un enlace a otra sección.
   // Fuera de pantalla no se gasta batería; al volver sigue donde iba, salvo pausa manual.
   new IntersectionObserver(([e]) => {
-    onScreen = e.isIntersecting;
+    if (e.intersectionRatio < .5) passing = false;
+    else if (autoStart && !passing) { play(true); return; }
     if (film.dataset.state !== "playing") return;
-    if (onScreen) video.play().catch(() => {}); else video.pause();
-  }).observe(film);
-
-  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
-  if (!calm && !seen() && !location.hash) play(true);
+    if (e.isIntersecting) video.play().catch(() => {}); else video.pause();
+  }, { threshold: [0, .5] }).observe(film);
 }
