@@ -71,24 +71,24 @@
 
     <!-- ===== Inicio: película =====
          Los textos aparecen según data-from / data-to (segundos del video). Ver assets/js/film.js.
-         data-desktop y data-mobile vacíos = sin película: se ve la foto con el titular.
-         Para activarla: assets/video/intro-desktop.mp4 y assets/video/intro-mobile.mp4
-         (se generan con tools/build-film.sh) y descomentar el crédito del footer. -->
-    <section class="film s-dark" id="inicio" data-state="static" data-title-at="21.2" aria-labelledby="film-title">
+         El video se genera con tools/build-film.sh. El crédito del footer es obligatorio
+         mientras se use. Con data-desktop y data-mobile vacíos queda sólo la imagen fija. -->
+    <section class="film s-dark" id="inicio" data-state="static" data-title-at="22.9" aria-labelledby="film-title">
       <picture class="film__poster">
         <source media="(max-width: 700px) and (orientation: portrait)" srcset="assets/img/film-poster-mobile.webp" width="720" height="1280">
         <img src="assets/img/film-poster-desktop.webp" alt="" width="1600" height="900" fetchpriority="high">
       </picture>
-      <video class="film__video" data-desktop="" data-mobile="" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      <video class="film__video" data-desktop="assets/video/intro-desktop.mp4" data-mobile="assets/video/intro-mobile.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
       <div class="film__scrim"></div>
 
       <div class="wrap film__stage">
         <div class="film__lines">
           <p class="film__line" data-from="0.5" data-to="3.4">Este es el Caribe mexicano.</p>
           <p class="film__line" data-from="4.1" data-to="7.0">Y así amanece en temporada de sargazo.</p>
-          <p class="film__line" data-from="7.8" data-to="12.6">156,631 toneladas recolectadas en una temporada. <small>Quintana Roo, 2026. Récord histórico.</small></p>
-          <p class="film__line" data-from="13.4" data-to="16.4">Con basura entre el alga.</p>
-          <p class="film__line" data-from="17.2" data-to="20.6">Tierra adentro, el lirio acuático cubre lagos y presas.</p>
+          <p class="film__line" data-from="7.8" data-to="11.4">156,631 toneladas recolectadas en una temporada. <small>Quintana Roo, 2026. Récord histórico.</small></p>
+          <p class="film__line" data-from="12.4" data-to="15.1">Con basura entre el alga.</p>
+          <p class="film__line" data-from="16.1" data-to="18.6">Tierra adentro, el lirio acuático cubre lagos y presas.</p>
+          <p class="film__line" data-from="19.6" data-to="22.3">Kaax ya trabaja en el agua. <small>Prueba con alga flotante, noviembre de 2026.</small></p>
         </div>
 
         <div class="film__title">
@@ -188,8 +188,10 @@
 
         <div class="grid outings">
           <figure class="outings__main reveal">
-            <img src="assets/img/kaax-muelle.webp" alt="Kaax sobre un muelle de madera: dos flotadores blancos, caja estanca arriba y la red de captación al frente" width="1800" height="1116" loading="lazy">
-            <figcaption><b>La red de captación</b> va al frente, entre los dos flotadores.</figcaption>
+            <video controls muted playsinline preload="none" poster="assets/img/kaax-recoleccion.webp" width="1280" height="720" aria-label="Video sin sonido: Kaax avanza entre alga flotante y la va juntando">
+              <source src="assets/video/kaax-recoleccion.mp4" type="video/mp4">
+            </video>
+            <figcaption><b>Kaax entre alga flotante.</b> Prueba en un entorno privado, noviembre de 2026.</figcaption>
           </figure>
           <article class="outings__item reveal">
             <img src="assets/img/kaax-operacion-hd.webp" alt="Integrante del equipo sentado en un muelle con una laptop, operando a Kaax en el agua" width="1600" height="1200" loading="lazy">
@@ -339,9 +341,10 @@
             </div>
             <!-- Trampa para bots: una persona no ve este campo. -->
             <input type="text" name="sitio_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+            <p class="form-note">Usamos tu nombre, correo y mensaje solo para responderte. Consulta el <a href="privacidad.html">aviso de privacidad</a>.</p>
             <button class="btn btn--solid" type="submit">Enviar mensaje <span class="arrow" aria-hidden="true">→</span></button>
             <p class="form-status" role="status" aria-live="polite"></p>
-            <noscript><p class="form-note">Para enviar el formulario activa JavaScript, o escríbenos por Instagram.</p></noscript>
+            <noscript><p class="form-status">Para enviar el formulario activa JavaScript, o escríbenos por Instagram.</p></noscript>
           </form>
         </div>
       </div>
@@ -382,8 +385,9 @@
       </div>
       <div class="footer__bottom mono">
         <p>© <span data-year>2026</span> DAY1Robotics · México</p>
-        <!-- Crédito obligatorio por licencia mientras la película esté activa:
-        <p>Video: <a href="https://www.vecteezy.com/members/ronharris" target="_blank" rel="noopener">Ron Harris</a> y <a href="https://www.vecteezy.com/members/kampee_p" target="_blank" rel="noopener">kampee_p</a>, <a href="https://www.vecteezy.com" target="_blank" rel="noopener">Vecteezy</a>. Tomas ilustrativas.</p> -->
+        <!-- Crédito obligatorio por la licencia gratuita de Vecteezy. -->
+        <p>Tomas ilustrativas: <a href="https://www.vecteezy.com/members/ronharris" target="_blank" rel="noopener">Ron Harris</a> y <a href="https://www.vecteezy.com/members/kampee_p" target="_blank" rel="noopener">kampee_p</a>, <a href="https://www.vecteezy.com" target="_blank" rel="noopener">Vecteezy</a></p>
+        <a href="privacidad.html">Aviso de privacidad</a>
         <a href="#top">Volver arriba <span aria-hidden="true">↑</span></a>
       </div>
     </div>
