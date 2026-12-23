@@ -2,7 +2,7 @@
    - Navegación: fondo al hacer scroll y menú móvil accesible.
    - Aparición suave de elementos .reveal al entrar en pantalla.
    - Desplazamiento leve (parallax) de elementos [data-parallax].
-   - Año actual en el footer y aviso del formulario mientras no esté conectado.
+   - Año actual en el footer.
    Todo respeta prefers-reduced-motion. */
 
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -62,16 +62,3 @@ if (!reduced && parallax.length) {
 
 /* ---------- Año del footer ---------- */
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
-
-/* ---------- Formulario de contacto ----------
-   GitHub Pages no procesa formularios: el envío lo recibe un servicio externo
-   (p. ej. Formspree) definido en el atributo action. Mientras el action siga
-   con el marcador PENDIENTE, se avisa en pantalla en lugar de enviar a una URL rota. */
-const form = document.querySelector("#contact-form");
-form?.addEventListener("submit", (e) => {
-  if (form.action.includes("PENDIENTE")) {
-    e.preventDefault();
-    form.querySelector(".form-status").textContent =
-      "El formulario aún no está conectado. Mientras tanto, escríbenos por Instagram.";
-  }
-});

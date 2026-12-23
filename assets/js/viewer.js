@@ -1,7 +1,7 @@
 /* DAY1Robotics — visor 3D del modelo de Kaax (three.js desde CDN, ver import map en el HTML).
 
    Contenedores admitidos:
-     <div data-viewer="hero">   portada: gira lento y con el scroll; no se toca.
+     <div data-viewer="hero">   inicio: gira lento y con el scroll; no se toca.
      <div data-viewer="orbit">  página de Kaax: el visitante lo gira con el ratón.
 
    - El GLB (assets/model/kaax.glb) se descarga una sola vez y se clona por visor.
@@ -33,10 +33,9 @@ function createViewer(host, mode) {
   camera.position.set(0, mode === "hero" ? 0.3 : 0.42, 1).normalize();
 
   // Luz sobria: relleno neutro, luz principal blanca y un contraluz con el acento teal.
-  // En la portada la luz es más baja para que el titular mantenga contraste sobre el modelo.
   const hero = mode === "hero";
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x1a1d1d, hero ? 0.55 : 1.25));
-  const key = new THREE.DirectionalLight(0xffffff, hero ? 1.5 : 2.2); key.position.set(4, 7, 5); scene.add(key);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x1a1d1d, hero ? 0.9 : 1.25));
+  const key = new THREE.DirectionalLight(0xffffff, hero ? 1.9 : 2.2); key.position.set(4, 7, 5); scene.add(key);
   const rim = new THREE.DirectionalLight(0x3fc8ba, 1.4); rim.position.set(-5, 2, -4); scene.add(rim);
 
   const pivot = new THREE.Group();
@@ -62,11 +61,7 @@ function createViewer(host, mode) {
   resize();
 
   // Normaliza por la esfera envolvente (no cambia al girar): el modelo nunca se recorta.
-  // En la portada el modelo va en un solo material grafito: el titular blanco se lee encima.
-  const graphite = hero && new THREE.MeshStandardMaterial({ color: 0x4a5151, metalness: 0.35, roughness: 0.5 });
-
   function place(obj) {
-    if (graphite) obj.traverse((m) => { if (m.isMesh) m.material = graphite; });
     obj.rotation.x = MODEL_FIX_X;
     const sphere = new THREE.Box3().setFromObject(obj).getBoundingSphere(new THREE.Sphere());
     const k = 1 / (sphere.radius || 1);
@@ -80,11 +75,11 @@ function createViewer(host, mode) {
 
   let tick;
   if (mode === "hero") {
-    // Gira con el progreso del scroll a través de la portada, más una deriva lenta.
+    // Gira con el progreso del scroll a través de la sección, más una deriva lenta.
     let target = 0, current = 0;
     const progress = () => {
       const r = host.getBoundingClientRect();
-      target = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height)));
+      target = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
     };
     addEventListener("scroll", progress, { passive: true });
     progress();
@@ -93,7 +88,6 @@ function createViewer(host, mode) {
       const drift = reduced ? 0 : performance.now() * 0.00006;
       pivot.rotation.y = -0.7 + current * Math.PI * 0.9 + drift;
       pivot.rotation.x = 0.08 + current * 0.25;
-      pivot.position.y = 0.2 - current * 0.4;
     };
   } else {
     const ctrl = new OrbitControls(camera, renderer.domElement);

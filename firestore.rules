@@ -1,0 +1,29 @@
+rules_version = '2';
+
+// Pegar en Consola de Firebase → Firestore Database → Reglas → Publicar.
+// El sitio sólo puede CREAR mensajes. Nadie puede leerlos, cambiarlos ni borrarlos
+// desde internet: se consultan en la consola con la cuenta del equipo.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function texto(campo, maximo) {
+      return request.resource.data[campo] is string
+        && request.resource.data[campo].size() > 0
+        && request.resource.data[campo].size() <= maximo;
+    }
+
+    match /mensajes/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['nombre', 'correo', 'mensaje', 'creado'])
+        && texto('nombre', 120)
+        && texto('correo', 200)
+        && request.resource.data.correo.matches('^[^@\\s]+@[^@\\s]+[.][^@\\s]+$')
+        && texto('mensaje', 4000)
+        && request.resource.data.creado == request.time;
+      allow read, update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
